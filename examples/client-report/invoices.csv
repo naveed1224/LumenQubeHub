@@ -1,0 +1,8 @@
+invoice_id,invoice_month,service,amount_usd
+OCT-101,2026-10,Retainers,12000
+OCT-102,2026-10,Research,6000
+OCT-103,2026-10,Workshops,2000
+NOV-101,2026-11,Retainers,12600
+NOV-102,2026-11,Research,4200
+NOV-103,2026-11,Workshops,4200
+NOV-102,2026-11,Research,4200
