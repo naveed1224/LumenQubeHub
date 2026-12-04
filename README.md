@@ -1,8 +1,24 @@
 # LumenQube
 
-LumenQube is a desktop workspace for PDFs, spreadsheets, documents, and presentations. Consultants and small teams can use LumenAgent to turn source files into a client report, then edit the figures and the wording before sharing it.
+LumenQube brings PDFs, spreadsheets, documents and presentations into one desktop workspace. Start with a file you already have. Fill and sign a volunteer form, check a spreadsheet total, or turn your notes into a short update.
 
-**[Download LumenQube](https://lumenqube.com/?utm_source=github&utm_medium=readme&utm_campaign=dec26-download#download)** · **[Latest release](https://github.com/naveed1224/LumenQubeHub/releases/latest)** · **[User guide](https://lumenqube.com/docs)**
+**Visit [lumenQube.com](https://lumenQube.com) to download** for Mac, Windows or Linux. [Latest release](https://github.com/naveed1224/LumenQubeHub/releases/latest) · [User guide](https://lumenQube.com/docs)
+
+## Illuminate you AI private Workspace
+
+Ever corrected a number in a spreadsheet and forgotten to fix it on the slide? The homepage demo follows one folder through a spreadsheet, a two-page memo and a 12-slide presentation. About 15 seconds in, slide 3 shows the same $3.56M you just saw in the report. The figures are sample data.
+
+[![The Q3 review in the desktop editor. Slide 3 shows $3.56M and “The mix shifted toward hardware.”](media/social/2026-12/website-animations/q3-slide.jpg)](https://lumenQube.com/)
+
+[Watch the homepage demo](https://lumenQube.com/) · [Open the recording](https://github.com/naveed1224/LumenQubeHub/raw/refs/heads/main/media/social/2026-12/website-animations/q3-homepage.mp4)
+
+## Introducing LumenAgent Work: Private Work Agent for your Desktop
+
+Your notes say Wednesday. Someone moved the deadline in the team chat. Which date should go in the reminder? In the Work demo, the agent reads the selected notes and connected Slack conversation, drafts a brief, and catches the conflicting date. You see the attachment and the four recipients before you approve the email.
+
+[![The launch brief beside an email approval card. The reviewer has corrected a date, and the sender can review the attachment and four recipients.](media/social/2026-12/website-animations/work-approval.jpg)](https://lumenQube.com/work)
+
+[Watch LumenAgent Work](https://lumenQube.com/work) · Visit [lumenQube.com](https://lumenQube.com) to download.
 
 ## Try a client report
 
