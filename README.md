@@ -1,26 +1,28 @@
-# IO Lumen Doc
+# LumenQube
 
-One document hub for **Mac, Windows & Linux** — edit PDFs, build spreadsheets,
-write documents, design on an infinite canvas, take notes, and automate
-workflows, with AI woven through every surface.
+LumenQube is a desktop workspace for PDFs, spreadsheets, documents, and presentations. Consultants and small teams can use LumenAgent to turn source files into a client report, then edit the figures and the wording before sharing it.
 
-### Download
+**[Download LumenQube](https://lumenqube.com/?utm_source=github&utm_medium=readme&utm_campaign=dec26-download#download)** · **[Latest release](https://github.com/naveed1224/LumenQubeHub/releases/latest)** · **[User guide](https://lumenqube.com/docs)**
 
-**→ https://lumenqube.com**
+## Try a client report
 
-This repository hosts the official release installers. Grab the latest build for
-your platform from the [Releases](../../releases/latest) page, or from the
-website above (it auto-detects your OS).
+An agency's invoice export shows 26% growth. One invoice appears twice. What number belongs in the client email?
 
-| Platform | File |
-|----------|------|
-| macOS (Apple Silicon) | `IO-Lumen-Doc-mac-arm64.dmg` |
-| macOS (Intel)         | `IO-Lumen-Doc-mac-x64.dmg` |
-| Windows (x64)         | `IO-Lumen-Doc-win-x64-Setup.exe` |
-| Windows (ARM64)       | `IO-Lumen-Doc-win-arm64-Setup.exe` |
-| Linux (AppImage)      | `IO-Lumen-Doc-linux.AppImage` |
-| Linux (Debian/Ubuntu) | `IO-Lumen-Doc-linux.deb` |
+[Open the seven-row sample, reporting prompt, and worked answer](examples/client-report/README.md). All figures are fictional.
 
-macOS 11+ · Windows 10/11 · Linux (AppImage or .deb) · 64-bit.
+[![Worked example. An invoice for 4,200 dollars appears twice. Correcting it changes November billings growth from 26 percent to 5 percent.](examples/client-report/report-check.png)](examples/client-report/README.md)
 
-© LumenQube · IO Lumen Doc. All rights reserved.
+## Desktop downloads
+
+This repository hosts the official release installers. Core editing is free with a free account. AI includes a monthly allowance, and paid plans offer more. Ordinary editing takes place on your device. AI, sharing, and publishing use cloud services. [Pricing](https://lumenqube.com/#pricing) · [Security](https://lumenqube.com/security)
+
+| Platform | Installer |
+| --- | --- |
+| macOS, Apple silicon | `LumenQube-mac-arm64.dmg` |
+| macOS, Intel | `LumenQube-mac-x64.dmg` |
+| Windows, x64 | `LumenQube-win-x64-Setup.exe` |
+| Windows, ARM64 | `LumenQube-win-arm64-Setup.exe` |
+| Linux, AppImage | `LumenQube-linux.AppImage` |
+| Debian or Ubuntu, .deb | `LumenQube-linux.deb` |
+
+© LumenQube. All rights reserved.
